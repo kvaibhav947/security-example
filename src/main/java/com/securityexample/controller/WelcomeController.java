@@ -12,6 +12,11 @@ public class WelcomeController {
         return "welcome";
     }
 
+    @GetMapping("/api/v1/hello")
+    public string namashte() {
+        return "Namshte";
+    }
+
     @GetMapping("/hi")
     public String hi(){
         return "hi";
